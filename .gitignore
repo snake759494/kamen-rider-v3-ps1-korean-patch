@@ -1,0 +1,18 @@
+# 게임 원본·산출물 (배포하지 않음)
+*.iso
+*.bin
+*.cue
+*.xdelta
+*.mcr
+work/
+ext/
+# 글꼴·외부 실행 파일·이미지
+fonts/
+*.ttf
+*.exe
+*.dll
+*.png
+*.jpg
+!docs/images/*.jpg
+__pycache__/
+*.pyc
