@@ -1,10 +1,10 @@
 # 가면라이더 V3 PS1 한글패치
 
-PS1 일본판 **仮面ライダーV3 (SLPS-02964)**용 비공식 한국어 패치입니다. 메뉴·옵션·스토리 화 제목·기술표·카드 설명·메모리 카드 안내와 그림 글자, 동영상 자막까지 한국어로 바꿨습니다. 현재 배포판은 **v1.0 (2026-12-20)**입니다.
+PS1 일본판 **仮面ライダーV3 (SLPS-02964)**용 비공식 한국어 패치입니다. 메뉴·옵션·스토리 화 제목·기술표·카드 설명·메모리 카드 안내와 그림 글자, 동영상 자막까지 한국어로 바꿨습니다. 현재 배포판은 **v1.1 (2026-12-22)**입니다.
 
 [패치 다운로드](https://github.com/snake759494/kamen-rider-v3-ps1-korean-patch/releases/latest) · [기술 설명](docs/TECHNICAL.md) · [재빌드](docs/BUILD.md) · [변경 기록](CHANGELOG.md) · [권리 안내](RIGHTS.md)
 
-릴리즈 첨부 파일은 한글패치 **Kamen_Rider_V3_KO_v1.0.xdelta** 하나입니다. 원본 및 완성 BIN, 추출한 게임 파일, 글꼴 파일, 외부 실행 파일은 포함하지 않습니다.
+릴리즈 첨부 파일은 한글패치 **Kamen_Rider_V3_KO_v1.1.xdelta** 하나입니다. 원본 및 완성 BIN, 추출한 게임 파일, 글꼴 파일, 외부 실행 파일은 포함하지 않습니다.
 
 ![타이틀](docs/images/01_title.jpg)
 
@@ -20,17 +20,17 @@ PS1 일본판 **仮面ライダーV3 (SLPS-02964)**용 비공식 한국어 패�
 | 원본 크기 | 601,230,000 바이트 |
 | 원본 MD5 | `b55a41672a870f5dccf83fd03f7f410b` |
 | 원본 SHA-256 | `752b1c7fb8890c7666efe2f694d9d64f781f633eabe3ecc01305a1e21130d70f` |
-| xdelta 크기 | 50,857,932 바이트 |
-| xdelta SHA-256 | `a23101fa848d10ee85f131d71e0ea9a7e25536d3346bacbc51d651387771ae90` |
+| xdelta 크기 | 50,863,626 바이트 |
+| xdelta SHA-256 | `2758b2c92f147574cd2351ecf0f1639fbae0df7c9f7d1f2f76d4c6aa0cef6765` |
 | 완성 BIN 크기 | 601,230,000 바이트 (원본과 같음) |
-| 완성 BIN MD5 | `61e3f1b3039541ffc22445d89f5aecfb` |
-| 완성 BIN SHA-256 | `ecb14cda24963337b586a9e440f69eca8045226d7a6b1bd16e39f21c14424c25` |
+| 완성 BIN MD5 | `6ea2def30d4445f7128b730dd4e68c00` |
+| 완성 BIN SHA-256 | `741778cd4336ecbf4d49bd48cfaef560d331c81742a3092156190c2483919c77` |
 
 원본 게임 파일은 사용자가 별도로 준비해야 합니다. 다른 패치가 적용된 BIN 에 덧씌우지 말고 항상 위 원본에 적용하세요. CHD·PBP 등으로 변환한 이미지에는 적용할 수 없습니다. xdelta 가 큰 것은 자막을 넣어 다시 만든 동영상과 무압축 생성 때문입니다.
 
 ## 패치 적용 방법
 
-1. 릴리즈에서 `Kamen_Rider_V3_KO_v1.0.xdelta`를 받습니다.
+1. 릴리즈에서 `Kamen_Rider_V3_KO_v1.1.xdelta`를 받습니다.
 2. xdeltaUI 의 **Apply Patch** 탭에서 **Patch** 에 xdelta 파일, **Source File** 에 원본 BIN, **Output File** 에 `Kamen Rider V3 (Korean).bin`을 지정하고 **Patch** 를 누릅니다.
 3. 원본 `.cue` 를 복사해 이름을 바꾸고 `FILE "..."` 줄을 새 `.bin` 파일명으로 고칩니다.
 4. 결과 BIN 의 해시를 위 표와 비교한 뒤 DuckStation 등 PS1 에뮬레이터에서 `.cue` 를 엽니다.
@@ -38,13 +38,13 @@ PS1 일본판 **仮面ライダーV3 (SLPS-02964)**용 비공식 한국어 패�
 명령줄에서는 다음과 같이 적용합니다.
 
 ```powershell
-.\xdelta3.exe -d -s '.\Kamen Rider V3 (Japan).bin' '.\Kamen_Rider_V3_KO_v1.0.xdelta' '.\Kamen Rider V3 (Korean).bin'
+.\xdelta3.exe -d -s '.\Kamen Rider V3 (Japan).bin' '.\Kamen_Rider_V3_KO_v1.1.xdelta' '.\Kamen Rider V3 (Korean).bin'
 ```
 
 원본·패치·결과 해시를 자동 검사하는 도구도 있습니다(Python 3 필요).
 
 ```powershell
-python tools/apply_release.py --xdelta '.\xdelta3.exe' --source '.\Kamen Rider V3 (Japan).bin' --patch '.\Kamen_Rider_V3_KO_v1.0.xdelta' --output '.\Kamen Rider V3 (Korean).bin'
+python tools/apply_release.py --xdelta '.\xdelta3.exe' --source '.\Kamen Rider V3 (Japan).bin' --patch '.\Kamen_Rider_V3_KO_v1.1.xdelta' --output '.\Kamen Rider V3 (Korean).bin'
 ```
 
 - 원본판에서 만든 세이브 스테이트는 쓰지 마세요. 이어 하기는 게임 안 메모리 카드 저장으로 하세요.
